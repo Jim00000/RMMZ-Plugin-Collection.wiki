@@ -1,13 +1,13 @@
 # LightMap (WIP)
 
-## Dependency
+<u>**Dependency**</u>
 - JPC_Core.js
 
-## How to use this plugin
+<u>**How to use this plugin**</u>
 
 WIP...
 
-## Screenshots
+<u>**Screenshots**</u>
 
 ![alt](https://imgur.com/ZM9Ssir.png)
 ![alt](https://i.imgur.com/NNIs5QV.png)
