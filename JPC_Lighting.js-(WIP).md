@@ -1,4 +1,4 @@
-# LightMap
+# Lighting
 
 This plugin adds lighting effect on game map.
 
