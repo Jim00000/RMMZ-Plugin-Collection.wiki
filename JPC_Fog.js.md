@@ -1,4 +1,4 @@
-# Fog
+# Fog (WIP)
 
 This plugin adds fog effect on the game map.
 
