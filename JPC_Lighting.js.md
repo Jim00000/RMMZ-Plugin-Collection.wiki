@@ -1,4 +1,4 @@
-# Lighting
+# Lighting (WIP)
 
 This plugin adds lighting effect on game map.
 
