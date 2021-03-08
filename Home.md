@@ -5,8 +5,3 @@ Welcome to the JPC's plugins wiki!
 - JPC_GodRayFilter.js (WIP)
 - [JPC_Lighting.js (WIP)](https://github.com/Jim00000/RMMZ-Plugin-Collection/wiki/JPC_Lighting.js)
 - JPC_QuickSaveAndLoad.js (WIP)
-
-## On schedule (in alphabetical order)
-- JPC_DayNightCycle.js
-- JPC_DateTimeSystem.js
-- JPC_Particle.js
