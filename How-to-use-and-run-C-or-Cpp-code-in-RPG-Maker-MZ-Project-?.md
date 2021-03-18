@@ -27,11 +27,10 @@ Line 181: variables['msbuild_path'] = path.join(vsSetup.path, 'MSBuild', '15.0',
           variables['msbuild_path'] = path.join(vsSetup.path, 'MSBuild', 'Current','Bin', 'MSBuild.exe') // check and change by yourself
 ... // don't care
 ```
-It is done.
 
-## Optional (make change if some problems occur during configuration)
+## Optional (make change if config goes wrong)
 
-In nw-gyp configuration, if you have such problems:
+In nw-gyp configuration, if you have such errors:
 ```
 gyp info spawn args ]
   File "<string>", line 1
@@ -51,9 +50,13 @@ Line 179: 'v8_host_byteorder': '<!(python -c "import sys; print sys.byteorder")'
 ... // don't care
 ```
 
+If you have installed both python 2 and python 3, this error maybe occurs.
+
 # Example
 
 Create an "example" folder and enter, use `npm init` to initialize and configure. Besides, we have files as following :
+
+## Files
 
 - filename: example/hello.cpp
 ```
@@ -121,6 +124,29 @@ NODE_API_MODULE(example, Init);
   }
 }
 ```
+
+## Config
+
+`$ nw-gyp configure --target=0.44.5`
+
+Now a build folder is generated.
+
+## Build
+
+Open example/build/example.vcxproj with Visual Studio 2019 and "Build"->"Build Project" (Shortkey : F7).
+The node is built and placed at example/build/<Debug|Release>/example.node
+
+## Verification
+
+Open RPG Maker MZ editor and playtest. Run the game and open DevTools. Use 
+
+```
+var foo = require('<path-to-example-node>/example.node')
+foo.hello()
+```
+
+It should output "Hello World !"
+
 # References
 
 - [A simple guide to load C/C++ code into Node.js JavaScript Applications](https://medium.com/jspoint/a-simple-guide-to-load-c-c-code-into-node-js-javascript-applications-3fcccf54fd32)
