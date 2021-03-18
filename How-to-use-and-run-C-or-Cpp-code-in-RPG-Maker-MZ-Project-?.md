@@ -16,7 +16,7 @@ $ npm install -g node-gyp nw-gyp node-api node-addon-api nan
 
 We need to modify a few files. This is a workaround to bypass some errors because many latest tools are unsupported by nw-gyp and nw.js.
 
-- Open and Edit ~\AppData\Roaming\npm\node_modules\nw-gyp\lib\configure.js
+- Open and Edit ~\AppData\Roaming\npm\node_modules\nw-gyp\lib\configure.js [[Link]](https://github.com/Jim00000/RMMZ-Plugin-Collection/releases/download/wiki/configure.js)
 ```
 ... // don't care
 Line 176: gyp.opts.msvs_version = '2015' ====== change to ======> gyp.opts.msvs_version = '2019'
@@ -42,7 +42,7 @@ gyp ERR! configure error
 
 ```
 
-- Open and Edit ~\\.nw-gyp\0.44.5\config.gypi 
+- Open and Edit ~\\.nw-gyp\0.44.5\config.gypi [[Link]](https://github.com/Jim00000/RMMZ-Plugin-Collection/releases/download/wiki/config.gypi)
 ```
 ... // don't care
 Line 179: 'v8_host_byteorder': '<!(python -c "import sys; print sys.byteorder")', 
@@ -125,7 +125,7 @@ NODE_API_MODULE(example, Init);
 }
 ```
 
-## Config
+## Configuration
 
 `$ nw-gyp configure --target=0.44.5`
 
