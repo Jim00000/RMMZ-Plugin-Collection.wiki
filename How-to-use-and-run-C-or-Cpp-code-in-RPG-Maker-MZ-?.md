@@ -12,6 +12,12 @@ Install all of them. And then open terminal (You can use cmd on Windows or insta
 $ npm install -g node-gyp nw-gyp node-api node-addon-api nan
 ```
 
+or install to local
+
+```
+$ npm install node-api node-addon-api
+```
+
 where required versions are
 - node-gyp v7.1.2
 - nw-gyp v3.6.5
