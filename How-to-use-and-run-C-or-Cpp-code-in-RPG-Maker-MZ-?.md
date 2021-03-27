@@ -22,6 +22,7 @@ where required versions are
 - node-gyp v7.1.2
 - nw-gyp v3.6.5
 - node-api v0.0.1
+- node-addon-api v3.1.0
 - nan v2.14.2
 
 # Modification
