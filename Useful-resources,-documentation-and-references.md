@@ -1,3 +1,4 @@
 - [Documentation for RPG Maker MZ corescript](https://developer.rpgmakerweb.com/rpg-maker-mz/index.html)
 - [JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 - [MIT License FAQ](https://www.tawesoft.co.uk/kb/article/mit-license-faq)
+- [Learn Git Branching](https://learngitbranching.js.org/)
